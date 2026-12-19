@@ -1,0 +1,6 @@
+Model,Type,RMSE,MAE,R2,CV_RMSE,CV_Std
+Ridge (baseline),Linear Regression with L2 regularisation,0.1452,0.1197,0.8903,0.1418,0.0062
+Random Forest,Ensemble of 200 unpruned decision trees (bagging),0.1379,0.0895,0.901,0.1407,0.033
+Gradient Boosting,300 shallow trees trained sequentially (boosting),0.0944,0.0701,0.9536,0.0958,0.0098
+XGBoost,Extreme Gradient Boosting,0.0998,0.0735,0.9481,0.1009,0.0107
+LightGBM,Light Gradient Boosting Machine,0.0973,0.0702,0.9507,0.1054,0.0132
